@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dunny Deekshith | 3D Artist Portfolio</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Dunny Deekshith, 3D Artist specializing in environment design, props, and Unreal Engine projects.">
+  <meta name="keywords" content="3D Artist, Unreal Engine, Game Assets, Props, Environment Art, Blender, Maya, Substance Painter">
+  <meta name="author" content="Dunny Deekshith">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <script src="https://kit.fontawesome.com/your-kit-code.js" crossorigin="anonymous"></script>
+
+  <!-- Model Viewer -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #1a5276;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.1rem;
+    }
+    nav {
+      background: #154360;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #f39c12;
+    }
+    section {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1a5276;
+      margin-top: 0;
+    }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .portfolio-item {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      overflow: hidden;
+      text-align: center;
+      padding: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .portfolio-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .portfolio-item img {
+      max-width: 100%;
+      border-bottom: 1px solid #ddd;
+    }
+    model-viewer {
+      width: 100%;
+      height: 500px;
+      background: #eee;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      background: #1a5276;
+      color: #fff;
+      padding: 15px 0;
+      margin-top: 20px;
+    }
+    /* Resume preview */
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      border-radius: 8px;
+    }
+    /* Contact icons */
+    .contact-links a {
+      display: inline-block;
+      margin: 10px;
+      font-size: 1.2rem;
+      color: #1a5276;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .contact-links a:hover {
+      color: #f39c12;
+    }
+    /* Mobile nav toggle */
+    .menu-toggle {
+      display: none;
+      cursor: pointer;
+      font-size: 1.5rem;
+      color: #fff;
+    }
+    @media (max-width: 768px) {
+      nav {
+        display: none;
+        flex-direction: column;
+        text-align: center;
+      }
+      nav.active {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+        background: #154360;
+        padding: 10px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dunny Deekshith Kothapalli</h1>
+    <p>3D Artist | Environment & Props | Unreal Engine</p>
+  </header>
+
+  <div class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('active')">
+    ☰ Menu
+  </div>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#models">3D Models</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate 3D Artist with experience in modeling, texturing, and environment design for games, animation, and AR/VR projects. Skilled in Maya, Blender, ZBrush, Substance Painter, and Unreal Engine. I strive to create immersive and high-quality assets for the gaming industry.</p>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="project1.jpg" alt="Project 1" loading="lazy">
+        <p>Game Environment – Unreal Engine</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="project2.jpg" alt="Project 2" loading="lazy">
+        <p>Props & Weapons – Maya + Substance Painter</p>
+      </div>
+      <div class="portfolio-item">
+        <img src="project3.jpg" alt="Project 3" loading="lazy">
+        <p>AR/VR Models – Blender + PBR</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="models">
+    <h2>3D Model Viewer</h2>
+    <p>Interact with my 3D models directly in your browser:</p>
+
+    <model-viewer src="model1.glb" alt="3D Model 1" auto-rotate camera-controls ar></model-viewer>
+    <br><br>
+    <model-viewer src="model2.glb" alt="3D Model 2" auto-rotate camera-controls ar></model-viewer>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>You can <a href="Dunny_Deekshith_Kothapalli_Resume.pdf" target="_blank">download my resume here</a>.</p>
+    <iframe src="Dunny_Deekshith_Kothapalli_Resume.pdf"></iframe>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-links">
+      <a href="mailto:dunnydeekshith@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+      <a href="https://linkedin.com/in/your-link" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="https://artstation.com/your-link" target="_blank"><i class="fas fa-palette"></i> ArtStation</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Dunny Deekshith Kothapalli | Portfolio Website</p>
+  </footer>
+</body>
+</html>
